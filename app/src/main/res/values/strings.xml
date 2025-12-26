@@ -6,4 +6,5 @@
     <string name="error_wile_loading_data">Error wile loading data</string>
     <string name="title_promo">Promo</string>
     <string name="title_details">Details</string>
+    <string name="add_to_cart">Add to cart</string>
 </resources>

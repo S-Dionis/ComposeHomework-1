@@ -19,6 +19,7 @@ class ProductStateFactory @Inject constructor(
             price = product.price.let(priceFormatter::format),
             hasDiscount = product.hasDiscount,
             discount = product.resolveDiscount(),
+            navigationDestination = ru.otus.marketsample.Product(product.id, product.image)
         )
     }
 

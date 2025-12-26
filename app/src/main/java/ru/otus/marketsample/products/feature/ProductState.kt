@@ -18,4 +18,5 @@ data class ProductState(
     val price: String,
     val hasDiscount: Boolean,
     val discount: String,
+    val navigationDestination: Any,
 )

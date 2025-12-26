@@ -1,9 +1,11 @@
 package ru.otus.marketsample.products.feature.di
 
+import androidx.lifecycle.ViewModelProvider
 import dagger.Component
 import ru.otus.common.data.products.ProductRepository
 import ru.otus.common.data.promo.PromoRepository
 import ru.otus.common.di.FeatureScope
+import ru.otus.marketsample.MainActivity
 import ru.otus.marketsample.products.feature.ProductListFragment
 
 @FeatureScope
@@ -17,6 +19,7 @@ interface ProductListComponent {
         ): ProductListComponent
     }
 
+    fun inject(activity: MainActivity)
     fun inject(productListFragment: ProductListFragment)
 }
 
